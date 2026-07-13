@@ -786,6 +786,8 @@ footer hr{
 
     .home-buttons{
         flex-direction:column;
+        align-items:center;
+        justify-content: center;
     }
 
     .btn-blue,
